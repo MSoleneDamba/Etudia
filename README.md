@@ -1,10 +1,10 @@
 # Etudia
 A Netflix-style study app built in C: courses as seasons, chapters as episodes, quizzes, progress saving, and Code Quest practice labs.
-# 🎬 Study Series
+# 🎬 Study Series Style App
 
 > **Your courses, as a series.** Turn course notes into a Netflix-style series: watch episodes, learn with visual explanation videos, and practice with a coding game.
 
-Study Series was built for **Seneca Polytechnic — IPC144: Introduction to Programming Using C**. Instead of reading 59 pages of notes like a document, you watch them like a show: every course is a season, every chapter is an episode.
+Etudia was built for **Seneca Polytechnic — IPC144: Introduction to Programming Using C**. Instead of reading 59 pages of notes like a document, you watch them like a show: every course is a season, every chapter is an episode.
 
 ## ✨ Features
 
